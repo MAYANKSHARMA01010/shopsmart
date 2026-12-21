@@ -2,6 +2,15 @@
 
 ShopSmart is a full-stack, enterprise-grade e-commerce monorepo built with Next.js, Express, Prisma, and PostgreSQL. It demonstrates modern architectural patterns including Domain-Driven Design (DDD), the Repository Pattern, strict Type Safety, and robust CI/CD pipelines.
 
+## Live demo
+
+[Open the ShopSmart web demo](https://shopsmart-devops.vercel.app/)
+
+Start with the product catalog, use search or filters to find an item, and add it to your cart.
+
+- **Screenshots:** Pending. Planned views include the catalog, product details, and cart.
+- **Screen recording:** Pending. The walkthrough will cover browsing and adding a product to the cart.
+
 ## Features
 
 - **Authentication:** Secure JWT-based registration, login, and token refresh.
